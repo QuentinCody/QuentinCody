@@ -1,10 +1,5 @@
 - 👋 Hi, I’m @QuentinCody
-- 👀 I’m interested in learning probability and statistics
-- 🌱 I’m currently learning Python
-- 💞️ I’m looking to collaborate on Biology related Python projects
-- 📫 How to reach me ...
-
-<!---
-QuentinCody/QuentinCody is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Building tools that verify the software AI agents write.
+- GreenMain — Mutation testing. Find bugs your passing tests would miss.
+- SafeState — Deterministic simulation testing. Discover and reproduce failures across sequences of operations.
+I contribute regression tests and bug fixes to open-source projects using these tools.
